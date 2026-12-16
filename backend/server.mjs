@@ -6,10 +6,8 @@ import express from 'express';
 import cors from 'cors';
 import { fileURLToPath } from 'node:url';
 import './database.mjs'; // membuat tabel dan migrasi
-import './seed.mjs'; // data awal untuk demo
 import { galat } from './bantu.mjs';
 import { rute as ruteAuth } from './auth.mjs';
-import { rute as ruteTenantMenu } from './rute/tenant-menu.mjs';
 
 const app = express();
 
@@ -24,7 +22,6 @@ app.use('/uploads', express.static(fileURLToPath(new URL('./uploads/', import.me
 
 // Pasang semua rute. Setiap file rute dipegang satu anggota tim.
 app.use(ruteAuth);
-app.use(ruteTenantMenu);
 
 // ══════════════════════════════════════════════
 // PENANGANAN GALAT
