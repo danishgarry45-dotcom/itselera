@@ -1,0 +1,22 @@
+{
+  "name": "itselera-backend",
+  "version": "1.0.0",
+  "description": "Backend Express + SQLite untuk ITSelera",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "reset-db": "node -e \"import('node:fs').then(fs => ['itselera.db', 'itselera.db-wal', 'itselera.db-shm'].forEach(f => fs.rmSync(f, { force: true })))\""
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "keywords": [],
+  "author": "Kelompok 1",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
