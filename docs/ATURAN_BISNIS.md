@@ -1,7 +1,5 @@
 # Aturan bisnis ITSelera
 
-Dokumen ini dipegang analis bisnis. Isinya: kasus yang diselesaikan, model biaya layanan, dan setiap aturan bisnis beserta letaknya di kode. Angka aturan dikumpulkan di `backend/aturan.mjs`, jadi mengubah angka cukup di satu tempat.
-
 ## Kasus
 
 - **Klien:** pengelola Kantin Pusat ITS beserta tenant-tenantnya. **Pengguna akhir:** mahasiswa ITS.
