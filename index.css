@@ -1,0 +1,39 @@
+/* Palet ITSelera (diambil dari warna logo ITS): indigo, biru langit, kuning lotus. Font: Poppins. */
+:root {
+  --in: #2D1FB3;
+  --in2: #211784;
+  --int: #ECEAFB;
+  --ink: #15124F;
+  --mu: #5E5B7E;
+  --sky: #6CC4EC;
+  --skyt: #E4F4FC;
+  --lo: #FFD633;
+  --lot: #FFF6D1;
+  --bg: #F6F5FB;
+  --ln: #E7E5F2;
+  --ok: #0F7B4B;
+  --okt: #E2F5EC;
+  --bad: #C0362C;
+  --badt: #FDECEA;
+  --dk: #0E0C2E;
+  --bayang: 0 6px 20px rgba(21, 18, 79, 0.06);
+
+  font-family: 'Poppins', system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--bg);
+  color-scheme: light;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: var(--bg); }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.15; font-weight: 700; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+a { color: var(--in); }
+code { font-family: ui-monospace, Consolas, monospace; font-size: 0.9em; }
+:focus-visible { outline: 3px solid var(--sky); outline-offset: 2px; }
