@@ -9,10 +9,6 @@ import './database.mjs'; // membuat tabel dan migrasi
 import './seed.mjs'; // data awal untuk demo
 import { galat } from './bantu.mjs';
 import { rute as ruteAuth } from './auth.mjs';
-import { rute as ruteTenantMenu } from './rute/tenant-menu.mjs';
-import { rute as rutePesanan } from './rute/pesanan.mjs';
-import { rute as ruteChatUlasan } from './rute/chat-ulasan.mjs';
-import { rute as ruteDasbor } from './rute/dasbor.mjs';
 
 const app = express();
 
@@ -27,10 +23,6 @@ app.use('/uploads', express.static(fileURLToPath(new URL('./uploads/', import.me
 
 // Pasang semua rute. Setiap file rute dipegang satu anggota tim.
 app.use(ruteAuth);
-app.use(ruteTenantMenu);
-app.use(rutePesanan);
-app.use(ruteChatUlasan);
-app.use(ruteDasbor);
 
 // ══════════════════════════════════════════════
 // PENANGANAN GALAT
